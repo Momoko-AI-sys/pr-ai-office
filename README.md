@@ -21,6 +21,9 @@ Skill v5.1 をもとにしている。
 | cases/ | 案件ごとの確定資料 |
 | workspace/ | 成果物（plan/ 企画、draft/ 原稿、review/ 審査、research/ 調査、report/ 報告書） |
 
+## GitHub Copilot で使う場合
+`docs/COPILOT.md` を参照。Copilot 用のファイル（`.github/`）は `python3 scripts/build_copilot.py` で正本から作る。
+
 ## メモ
 - context/pr-context.md と cases/PILOT-T01 は、パイロット用の架空データ（北辰建設（仮称））。本番前に、実際の前提ファイルを作り直すこと。
 - 評価シートと想定回答は、このリポジトリに置かない。
