@@ -20,6 +20,6 @@ pr-context → release-purpose → interview → news-value → customer-value �
 ## Pilot notes（パイロット運用の補足）
 - 作業フォルダはこのリポジトリのルート。成果物は workspace/ 配下に保存する（plan/ 企画、draft/ 原稿・claims・self-check）。
 - 共通の前提ファイルは context/pr-context.md。
-- v4のSkill（interview / news-value / technical-explanation）はこの環境に無い。確定資料・公表条件は案件フォルダの source-vXX.md を正とし、取材工程は「人間への質問」で代替する。
+- v4のSkill（interview / technical-explanation / competitor-pr-analysis / pr-planning）はこの環境に無い。確定資料・公表条件は案件フォルダの source-vXX.md を正とし、取材工程は「人間への質問」で代替する。
 - 人間の承認・回答が必要な地点（ゲート）に来たら、作業を止めて、質問と現在の成果物の一覧を返す。推測で先に進めない。
 - 使ったSkillの名前を、最後の報告に列挙する。

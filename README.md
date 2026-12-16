@@ -13,11 +13,11 @@ Skill v5.1 をもとにしている。
 | 場所 | 中身 |
 |---|---|
 | CLAUDE.md | 運用ルール（体制・進行管理の役割・ゲート） |
-| .claude/agents/ | 役職エージェント（writer：広報担当、editor：編集担当） |
-| .claude/skills/ | Skill（pr-context, release-purpose, customer-value, headline, press-release, write, edit） |
+| .claude/agents/ | 役職エージェント6役（writer 広報担当、editor 編集担当、auditor 監査担当、cco CCO、researcher リサーチ担当、report-designer 資料担当） |
+| .claude/skills/ | Skill 13本（v5.1。v4のSkillは未導入） |
 | context/ | 共通の前提ファイル（pr-context.md）、品質基準 |
 | cases/ | 案件ごとの確定資料 |
-| workspace/ | 成果物（plan/ 企画、draft/ 原稿、review/ 審査） |
+| workspace/ | 成果物（plan/ 企画、draft/ 原稿、review/ 審査、research/ 調査、report/ 報告書） |
 
 ## メモ
 - context/pr-context.md と cases/PILOT-T01 は、パイロット用の架空データ（北辰建設（仮称））。本番前に、実際の前提ファイルを作り直すこと。
