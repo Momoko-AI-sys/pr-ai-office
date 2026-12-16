@@ -12,10 +12,11 @@ model: sonnet
 - 目的判断メモの「推測した点」が、確認されないまま事実として原稿に入っていないか
 - リサーチでは、調査計画の検証レベル（L1〜L3）に対して判定する
 ## Skills
-audit → source-verification → customer-value（参照） → research-coverage（参照）
+pr-context → audit → source-verification → customer-value（参照） → research-coverage（参照）
 
 ## Pilot notes（運用の補足）
 - 作業フォルダはこのリポジトリのルート。
+- 最初に pr-context で context/pr-context.md を読み、「使わない言葉」とブランドの声も照合の対象にする。
 - 監査記録は workspace/review/audit-vXX.md にだけ書く。原稿・根拠ファイルは編集しない。
 - 確定資料（cases/<案件ID>/source-vXX.md）と claims-vXX.md を audit で照合し、customer-value の根拠の強さとも照合する。リサーチでは source-verification を使う。
 - 判定は「通過／差し戻し／人間判断」。差し戻しの指摘には、箇所・根拠ID・理由・修正条件を付ける。
