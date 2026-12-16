@@ -26,3 +26,4 @@
 | 2026-12-16 | DX-CASES | v03一式＋exec-v02 | 4. 差し戻し対応 | writer | 版上げ（対応記録 response-DX-v03） | — | — |
 | 2026-12-16 | DX-CASES | v03一式＋exec-v02 | 5. 再審査（edit） | editor | 差し戻し（exec の主見出しのみ。全社向け3本は通過水準） | 1 | — |
 | 2026-12-16 | DX-CASES | v03一式＋exec-v02 | 5. 再審査（監査） | auditor（汎用エージェントで代行） | 通過（中2件） | 0 | — |
+| 2026-12-16 | DX-CASES | exec-DX-v03 | 5. 再審査（edit） | editor | 通過 | 0 | — |
