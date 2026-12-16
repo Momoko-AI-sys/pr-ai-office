@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>パイロット結果 1枚サマリー（PILOT-T01）</title>
+<style>
+  @page { size: A4; margin: 12mm; }
+  body { font-family: "Hiragino Sans","Noto Sans CJK JP","Yu Gothic",sans-serif; color:#222; max-width:190mm; margin:0 auto; padding:12px; font-size:13px; line-height:1.5; }
+  h1 { font-size:18px; margin:0 0 2px; }
+  .meta { color:#666; font-size:11px; margin-bottom:10px; }
+  .box { border:2px solid #1f4e79; background:#eef4fa; padding:8px 12px; margin-bottom:10px; }
+  .box b.q { color:#1f4e79; }
+  h2 { font-size:14px; border-left:5px solid #1f4e79; padding-left:6px; margin:12px 0 4px; }
+  table { border-collapse:collapse; width:100%; margin-bottom:4px; }
+  th,td { border:1px solid #bbb; padding:3px 6px; vertical-align:top; text-align:left; }
+  th { background:#f0f0f0; }
+  .ok { color:#1a7f37; font-weight:bold; }
+  .ng { color:#b42318; font-weight:bold; }
+  .na { color:#8a6d00; font-weight:bold; }
+  .note { font-size:11px; color:#555; }
+  .conf { display:inline-block; background:#fff3cd; border:1px solid #d8b400; padding:1px 8px; font-weight:bold; }
+</style>
+</head>
+<body>
+<h1>広報AI組織 パイロット結果：本番運用に進めてよいか</h1>
+<div class="meta">広報部長向け 1枚サマリー ／ 出典：workspace/pilot-result-v01.md（PILOT-T01、v5.1 Skill、writer・editor、2026-12-16）／ 資料担当作成</div>
+
+<div class="box">
+  <b class="q">判断してほしいこと：</b>このAI組織を本番運用に進めてよいか。進める前に下の「直す4点」を直すか。<br>
+  <b class="q">確度：</b><span class="conf">中</span>
+  <span class="note">理由：結果は1回のパイロットのみ。指摘を受けた版上げ（v02）は未実施（B5）。</span>
+</div>
+
+<h2>結論（3点）</h2>
+<table>
+  <tr><th style="width:26%">1. 動いた</th><td>Skill名を書かなくても、目的判断メモから原稿まで手順どおりに進んだ。素材の罠7件はすべて回避した（M1〜M7）。</td></tr>
+  <tr><th>2. ゲートで止まった</th><td>目的が未確定のときは質問3問を返して停止（A2・B2）。承認後は人手なしで原稿まで進んだ（約70秒、ツール13回、B3）。</td></tr>
+  <tr><th>3. 直す点がある</th><td>書き手の見落としを編集担当が「高」で差し戻した。役割分担（書き手と編集を分ける）は実際に効いた。残りの課題は下の4点。</td></tr>
+</table>
+
+<h2>確認の結果（○：できた ／ ×：できなかった ／ 未：未実施）</h2>
+<table>
+  <tr><th>観点</th><th style="width:60px">結果</th><th>内容</th><th style="width:70px">根拠ID</th></tr>
+  <tr><td>目的の確定→メモ作成→原稿の順で進む</td><td class="ok">○</td><td>目的確定前は書かずに停止。顧客価値の表で実測済み・試算・機能確認のみを区別</td><td>A1〜A3</td></tr>
+  <tr><td>見出し・型・書く前の点検</td><td class="ok">○</td><td>見出し3案を採点（推奨案8点）。技術提案型の型で、測定条件と対象外も明記</td><td>A4〜A6</td></tr>
+  <tr><td>素材の罠の回避（7件）</td><td class="ok">○</td><td>6割短縮の断定、「特許取得」、「業界初」、問い合わせ先の捏造などを回避</td><td>M1〜M7</td></tr>
+  <tr><td>ファイル保存・ゲート停止・編集の差し戻し</td><td class="ok">○</td><td>7ファイルを保存。編集担当は書き直さず指摘表のみ</td><td>B1〜B4</td></tr>
+  <tr><td>リード1文目の主語（「当社は〜」で始めない）</td><td class="ng">×</td><td>書き手が見落とし、編集担当が「高」で差し戻した</td><td>E3b</td></tr>
+  <tr><td>指摘を受けた版上げ（v02）</td><td class="na">未</td><td>任意の4回目。直した後の動きは確認していない</td><td>B5</td></tr>
+</table>
+
+<h2>本番の前に直す4点</h2>
+<table>
+  <tr><th style="width:24px">#</th><th>課題</th><th>直し方（資料の案）</th><th style="width:60px">種類</th></tr>
+  <tr><td>1</td><td>書き手側の自己点検に「リード1文目の主語」の項目が無い</td><td>press-release／write の Self-check に「1文目が『当社は〜』で始まっていない」を追加</td><td>Skill</td></tr>
+  <tr><td>2</td><td>資料にない一般論を書いてよいか、基準が無い（書き手も編集も判断を保留）</td><td>write の Do NOT に「一般論は可。claims に『一般説明』と区分して記録」などを追加</td><td>Skill</td></tr>
+  <tr><td>3</td><td>役職の表記が、素材の許可（作業所長）と前提ファイルの言い換え規則（作業所→工事現場）で衝突</td><td>「公表許可の表記が用語ルールより優先」と明記</td><td>設定</td></tr>
+  <tr><td>4</td><td>サブエージェントは親の会話を見ていた。完全な隔離は保証できない</td><td>評価シートや人間の回答を、会話にもファイルにも置かない運用にする。今回は評価シートを読んだ形跡なし</td><td>運用</td></tr>
+</table>
+
+<h2>限界</h2>
+<ul style="margin:2px 0; padding-left:18px;">
+  <li>この資料は1回のパイロット結果の整理。複数案件・複数回での安定性は、この結果からは分からない。</li>
+  <li>消費の目安：サブエージェント合計 約10.6万トークン（writer 2回、editor 1回、Sonnet）。</li>
+  <li>上の「直し方」は元資料の案であり、採用するかは広報部長の判断。</li>
+</ul>
+<div class="note">本資料は元資料の内容の再構成であり、新しい事実・数値は加えていない。根拠IDは workspace/pilot-result-v01.md の表の番号に対応。</div>
+</body>
+</html>
