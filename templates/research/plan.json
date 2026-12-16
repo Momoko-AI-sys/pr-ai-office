@@ -1,0 +1,27 @@
+{
+  "case_id": "",
+  "plan_version": "plan-v01",
+  "source_version": "source-v01",
+  "period": {
+    "from": "",
+    "to": ""
+  },
+  "entity_scope": [],
+  "cells": [
+    {
+      "cell_id": "C01",
+      "entity": "",
+      "channel": "official_release",
+      "required": true,
+      "mode": "sample",
+      "target": 3,
+      "completion_rule": ""
+    }
+  ],
+  "plan_approval": {
+    "decision": "pending",
+    "approver_id": "",
+    "plan_version": "",
+    "timestamp": ""
+  }
+}

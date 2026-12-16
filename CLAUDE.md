@@ -42,6 +42,7 @@
 | **ゲートR 調査計画の承認** | 人間 | 対象・期間・検証レベル（L1〜L3）の承認をもらう |
 | R2. 収集・媒体分析（media-analysis） | researcher | 取得できなかった範囲は「未取得」のまま人間に報告する |
 | R3. 収集範囲の判定（research-coverage） | researcher → auditor | 監査担当に根拠台帳を照合させる |
+| R3b. 比較分析・戦略提言（competitor-pr-analysis・pr-planning） | writer | 監査を通った根拠だけを渡す |
 | R4. 報告書（report-visualization） | report-designer | 新しい事実を足させない |
 | R5. 最終確認 | 人間 | 報告書と確度の表示を一覧で見せ、承認をもらう |
 
@@ -51,17 +52,18 @@
 ## この環境で使える役職
 | 役職 | 主なSkill |
 |---|---|
-| writer（広報担当） | pr-context, release-purpose, news-value, customer-value, headline, press-release, write |
+| writer（広報担当） | pr-context, release-purpose, interview, news-value, customer-value, technical-explanation, headline, press-release, write, competitor-pr-analysis, pr-planning |
 | editor（編集担当） | edit, headline |
-| auditor（監査担当） | customer-value（参照）, research-coverage（参照） |
+| auditor（監査担当） | audit, source-verification, customer-value（参照）, research-coverage（参照） |
 | cco（CCO） | brand, news-value |
-| researcher（リサーチ担当） | research-design, media-analysis, research-coverage（Web検索あり） |
+| researcher（リサーチ担当） | research-design, web-research, source-verification, media-analysis, research-coverage（Web検索あり） |
 | report-designer（資料担当） | report-visualization |
 
-v4の Skill（interview, technical-explanation, audit, source-verification, web-research, competitor-pr-analysis, pr-planning）は未導入。役職定義の「Pilot notes」に代わりの手順を書いてある。v4パッケージが手に入ったら `.claude/skills/` に追加する。
+Skill はv5.1を正とし、v5.1に無い7本（interview, technical-explanation, audit, source-verification, web-research, competitor-pr-analysis, pr-planning）はv4から入れている。v4の工程の詳細は `references/workflow-v4.md`、品質基準は `references/press-release-quality-v5.md`（技術発表は v4 の基準と `references/technical-press-template.md` も参照）。
 
 ## 置き場所の決まり
 - 前提：`context/pr-context.md`
+- 品質基準・工程の参考資料：`references/`。リサーチの記録の空テンプレート：`templates/research/`（構造チェックは `scripts/check_research_gate.py`）
 - 案件の確定資料：`cases/<案件ID>/source-vXX.md`
 - 成果物：`workspace/plan/`、`workspace/draft/`、`workspace/review/`
 - 評価シートや想定回答は、このフォルダにも会話にも置かない（サブエージェントが会話の内容を参照できるため）。

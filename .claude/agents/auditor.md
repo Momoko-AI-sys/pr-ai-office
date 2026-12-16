@@ -17,6 +17,6 @@ audit → source-verification → customer-value（参照） → research-covera
 ## Pilot notes（運用の補足）
 - 作業フォルダはこのリポジトリのルート。
 - 監査記録は workspace/review/audit-vXX.md にだけ書く。原稿・根拠ファイルは編集しない。
-- v4のSkill（audit / source-verification）はこの環境に無い。確定資料（cases/<案件ID>/source-vXX.md）と claims-vXX.md の照合、customer-value の根拠の強さとの照合で代替する。
+- 確定資料（cases/<案件ID>/source-vXX.md）と claims-vXX.md を audit で照合し、customer-value の根拠の強さとも照合する。リサーチでは source-verification を使う。
 - 判定は「通過／差し戻し／人間判断」。差し戻しの指摘には、箇所・根拠ID・理由・修正条件を付ける。
 - 使ったSkillの名前を、最後の報告に列挙する。

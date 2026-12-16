@@ -1,0 +1,32 @@
+{
+  "case_id": "",
+  "plan_version": "plan-v01",
+  "source_version": "source-v01",
+  "required_cell_ids": [
+    "C01"
+  ],
+  "coverage": [
+    {
+      "cell_id": "C01",
+      "state": "OPEN",
+      "search_ids": [],
+      "evidence_ids": []
+    }
+  ],
+  "evidence": [],
+  "claims": [],
+  "source_audit": {
+    "decision": "pending",
+    "plan_version": "",
+    "source_version": "",
+    "reviewer_id": "",
+    "timestamp": ""
+  },
+  "source_approval": {
+    "decision": "pending",
+    "plan_version": "",
+    "source_version": "",
+    "approver_id": "",
+    "timestamp": ""
+  }
+}

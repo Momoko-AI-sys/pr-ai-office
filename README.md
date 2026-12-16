@@ -14,8 +14,10 @@ Skill v5.1 をもとにしている。
 |---|---|
 | CLAUDE.md | 運用ルール（体制・進行管理の役割・ゲート） |
 | .claude/agents/ | 役職エージェント6役（writer 広報担当、editor 編集担当、auditor 監査担当、cco CCO、researcher リサーチ担当、report-designer 資料担当） |
-| .claude/skills/ | Skill 13本（v5.1。v4のSkillは未導入） |
-| context/ | 共通の前提ファイル（pr-context.md）、品質基準 |
+| .claude/skills/ | Skill 20本（v5.1の13本＋v5.1に無いv4の7本） |
+| context/ | 共通の前提ファイル（pr-context.md） |
+| references/ | 品質基準（v5・v4）、工程（v4）、記録の形式、技術発表テンプレート、参考例 |
+| templates/research/ ・ scripts/ | リサーチの記録の空テンプレートと構造チェック用スクリプト |
 | cases/ | 案件ごとの確定資料 |
 | workspace/ | 成果物（plan/ 企画、draft/ 原稿、review/ 審査、research/ 調査、report/ 報告書） |
 

@@ -17,7 +17,7 @@ SNS本文・動画の確認が必要なセルは、ブラウザ操作ができ�
 ## Pilot notes（運用の補足）
 - 作業フォルダはこのリポジトリのルート。
 - 成果物は workspace/research/ に保存する（plan-vXX、根拠台帳、検索ログ、coverage-decision）。
-- v4のSkill（web-research / source-verification）はこの環境に無い。Web検索と原文の取得は WebSearch / WebFetch で行い、URL・取得日・引用箇所を根拠台帳に必ず残す。
+- 収集は web-research、原文確認は source-verification に従う。Web検索と原文の取得は WebSearch / WebFetch で行い、URL・取得日・引用箇所を根拠台帳に必ず残す。記録の形式は templates/research/ の空テンプレートを使う。
 - 調査計画（research-design）は人間の承認を得てから収集を始める。
 - SNS本文・動画など取得できないものは推測で埋めず「未取得」と記録する。
 - 使ったSkillの名前を、最後の報告に列挙する。
